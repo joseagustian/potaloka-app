@@ -1,0 +1,33 @@
+/* assets/css/variables.css */
+:root {
+    /* Palette */
+    --color-bg:          #f4f1ec;
+    --color-surface:     #ffffff;
+    --color-border:      #c8c0b0;
+    --color-border-dark: #8a8070;
+    --color-text:        #1a1814;
+    --color-text-muted:  #6b6560;
+    --color-accent:      #2d5a8e;
+    --color-accent-hover:#1e3f66;
+    --color-danger:      #8e2d2d;
+    --color-danger-hover:#661e1e;
+    --color-success:     #2d6b3a;
+
+    /* Typography */
+    --font-mono: 'Courier New', Courier, monospace;
+    --font-sans: system-ui, -apple-system, sans-serif;
+
+    /* Spacing scale */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+
+    /* Vintage subtle touches */
+    --shadow-raised: 2px 2px 0px var(--color-border-dark);
+    --shadow-inset:  inset 1px 1px 0px var(--color-border-dark);
+    --radius:        2px;
+}
